@@ -1,0 +1,137 @@
+.container_home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  min-height: 100vh;
+  width: min(calc(100% - (2 * var(--margem-pagina))), var(--largura-pagina));
+  margin-inline: auto;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+.container-esquerda-home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: fit-content;
+  position: relative;
+  z-index: 10;
+}
+
+.titulo-nome-home {
+  font-family: var(--fonte-segunda);
+  color: white;
+  font-size: 7rem;
+  line-height: 0.85;
+  margin: 0;
+}
+
+.titulo-sobrenome-home {
+  color: var(--cor-azul);
+  font-family: var(--fonte-segunda);
+  font-size: 4.8rem;
+  line-height: 0.9;
+  margin: 0;
+}
+
+.frase-e-botao-home {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.frase-home {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 200;
+  font-family: var(--fonte-primeira);
+  color: white;
+  white-space: nowrap;
+}
+
+.botao-projetos {
+  animation: flutuar 3s ease-in-out infinite;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+  font-family: var(--fonte-primeira);
+  width: 170px;
+  color: white;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--cor-azul);
+  background-color: var(--cor-preta);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.botao-projetos:hover {
+  border-color: #62bfd4;
+  box-shadow: 0px 4px 15px rgba(121, 180, 223, 0.3);
+}
+
+@keyframes flutuar {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.container-foto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.minha-foto {
+  width: 430px;
+  height: auto;
+  margin-left: 15px;
+  object-fit: cover;
+}
+
+@media (max-width: 1080px) {
+  .titulo-nome-home {
+    font-size: 80px;
+  }
+  .titulo-sobrenome-home {
+    font-size: 58px;
+    margin-left: -15px;
+  }
+  .frase-home {
+    font-size: 13px;
+  }
+  .botao-projetos {
+    font-size: 12px;
+    width: 130px;
+  }
+  .minha-foto {
+    width: 370px;
+    height: auto;
+    margin-top: 0px;
+  }
+}
+
+@media (max-width: 820px) {
+  .container_home {
+    flex-direction: column-reverse;
+    gap: 40px;
+    margin-top: 30px;
+  }
+
+  .minha-foto {
+    width: min(440px, 100%);
+    height: auto;
+    margin-left: 0;
+  }
+}

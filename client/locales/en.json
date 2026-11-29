@@ -1,0 +1,74 @@
+{
+  "carregamento": {
+    "portfolio": "LOADING PORTFOLIO...",
+    "pronto": "ALL SET!",
+    "boasVindas": "HELLO, WELCOME TO MY SPACE!"
+  },
+  "menu": {
+    "abrir": "Open menu",
+    "fechar": "Close menu",
+    "navegacao": "Main navigation",
+    "idioma": "Language",
+    "projetos": "Projects",
+    "sobre": "About me",
+    "habilidades": "Skills",
+    "contato": "Contact",
+    "mudarIdioma": "Switch language to Portuguese"
+  },
+  "inicio": {
+    "atuacao": "Aspiring Full Stack Developer",
+    "projetos": "View my projects",
+    "textoAlternativoFoto": "Photo of Nicole Cassiano"
+  },
+  "projetos": {
+    "titulo": "PROJECTS",
+    "todos": "All",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "fullstack": "Full Stack",
+    "anterior": "Previous project",
+    "proximo": "Next project",
+    "vazio": "Projects in this stack will be available soon!",
+    "fimCategoria": "There are no more projects in this stack. More coming soon.",
+    "textoAlternativoImagem": "Image of the {{nome}} project",
+    "verProjeto": "View project",
+    "irParaProjeto": "Go to project {{numero}}",
+    "irParaFim": "Go to the end-of-category notice"
+  },
+  "sobre": {
+    "quem": "WHO",
+    "sou": "AM",
+    "eu": "I?",
+    "textoAlternativoComputador": "Illustration of a computer",
+    "linha1": "CURIOSITY, ATTENTION TO DETAIL, AND A LOVE OF DOING THINGS WELL DEFINE ME.",
+    "linha2": "I'M IN MY LAST YEAR OF HIGH SCHOOL, BALANCING MY STUDIES WITH A PASSION FOR PROGRAMMING.",
+    "linha3": "I LOVE TURNING IDEAS INTO REACT INTERFACES AND WATCHING PROJECTS COME TO LIFE ON GITHUB.",
+    "linha4": "OUTSIDE OF VS CODE, I SPEND TIME WITH FAMILY AND FRIENDS."
+  },
+  "habilidades": {
+    "titulo": "SKILLS",
+    "frontend": "FRONT END",
+    "descricaoFrontend": "Building modern, responsive interfaces with React, JavaScript, HTML, and CSS.",
+    "backend": "BACK END",
+    "descricaoBackend": "Building REST APIs, implementing server-side logic, and managing relational databases.",
+    "textoAlternativoTinta": "Illustration of paint"
+  },
+  "contato": {
+    "titulo": "CONTACT",
+    "introducao": "Let's create something amazing together. Reach out on one of these platforms or send me a message...",
+    "nome": "NAME",
+    "nomePlaceholder": "Your name",
+    "email": "EMAIL",
+    "emailPlaceholder": "youremail@gmail.com",
+    "assunto": "SUBJECT",
+    "assuntoPlaceholder": "Subject",
+    "mensagem": "MESSAGE",
+    "mensagemPlaceholder": "Message",
+    "enviar": "Send",
+    "enviado": "Email sent successfully!",
+    "camposObrigatorios": "Please fill in all fields before sending."
+  },
+  "rodape": {
+    "texto": "Full Stack Development"
+  }
+}

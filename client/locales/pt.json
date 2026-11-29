@@ -1,0 +1,74 @@
+{
+  "carregamento": {
+    "portfolio": "CARREGANDO PORTFÓLIO...",
+    "pronto": "TUDO PRONTO!",
+    "boasVindas": "OLÁ, SEJA BEM-VINDA AO MEU ESPAÇO!"
+  },
+  "menu": {
+    "abrir": "Abrir menu",
+    "fechar": "Fechar menu",
+    "navegacao": "Navegação principal",
+    "idioma": "Idioma",
+    "projetos": "Meus projetos",
+    "sobre": "Sobre mim",
+    "habilidades": "Habilidades",
+    "contato": "Contato",
+    "mudarIdioma": "Mudar idioma para inglês"
+  },
+  "inicio": {
+    "atuacao": "Desenvolvedora Full Stack em formação",
+    "projetos": "Ver meus projetos",
+    "textoAlternativoFoto": "Foto de Nicole Cassiano"
+  },
+  "projetos": {
+    "titulo": "PROJETOS",
+    "todos": "Todos",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "fullstack": "Full Stack",
+    "anterior": "Projeto anterior",
+    "proximo": "Próximo projeto",
+    "vazio": "Projetos dessa stack estarão disponíveis em breve!",
+    "fimCategoria": "Não há mais projetos nessa stack. Em breve adicionarei mais.",
+    "textoAlternativoImagem": "Imagem do projeto {{nome}}",
+    "verProjeto": "Ver projeto",
+    "irParaProjeto": "Ir para o projeto {{numero}}",
+    "irParaFim": "Ir para o aviso de fim da categoria"
+  },
+  "sobre": {
+    "quem": "QUEM",
+    "sou": "SOU",
+    "eu": "EU?",
+    "textoAlternativoComputador": "Ilustração de um computador",
+    "linha1": "CURIOSIDADE, ATENÇÃO AOS DETALHES E GOSTO PELAS COISAS BEM FEITAS ME DEFINEM.",
+    "linha2": "ESTOU NO ÚLTIMO ANO DO ENSINO MÉDIO, EQUILIBRANDO OS ESTUDOS COM A PAIXÃO POR PROGRAMAÇÃO.",
+    "linha3": "GOSTO DE TRANSFORMAR IDEIAS EM INTERFACES EM REACT E VER PROJETOS GANHANDO VIDA NO GITHUB.",
+    "linha4": "FORA DO VS CODE, DIVIDO MEU TEMPO COM FAMÍLIA E AMIGOS."
+  },
+  "habilidades": {
+    "titulo": "HABILIDADES",
+    "frontend": "FRONT-END",
+    "descricaoFrontend": "Desenvolvimento de interfaces modernas e responsivas com React, JavaScript, HTML e CSS.",
+    "backend": "BACK-END",
+    "descricaoBackend": "Desenvolvimento de APIs REST, lógica de servidor e gerenciamento de bancos de dados relacionais.",
+    "textoAlternativoTinta": "Ilustração de tinta"
+  },
+  "contato": {
+    "titulo": "CONTATO",
+    "introducao": "Vamos criar algo incrível juntos. Entre em contato por uma das plataformas ou envie-me uma mensagem...",
+    "nome": "NOME",
+    "nomePlaceholder": "Seu nome",
+    "email": "EMAIL",
+    "emailPlaceholder": "seuemail@gmail.com",
+    "assunto": "ASSUNTO",
+    "assuntoPlaceholder": "Assunto",
+    "mensagem": "MENSAGEM",
+    "mensagemPlaceholder": "Mensagem",
+    "enviar": "Enviar",
+    "enviado": "E-mail enviado com sucesso!",
+    "camposObrigatorios": "Por favor, preencha todos os campos antes de enviar."
+  },
+  "rodape": {
+    "texto": "Desenvolvimento Full Stack"
+  }
+}

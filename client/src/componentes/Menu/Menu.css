@@ -1,0 +1,133 @@
+.header_menu {
+  display: flex;
+  justify-content: center;
+}
+
+.container-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(calc(100% - 2rem), 1200px);
+  height: 68px;
+  box-sizing: border-box;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  color: white;
+  font-family: var(--fonte-primeira);
+  font-size: 15px;
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  background-color: rgba(29, 28, 28, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 12px;
+  transition: background-color 0.25s ease;
+}
+
+.titulo-meu-nome a {
+  font-size: 20px;
+  color: var(--cor-azul);
+}
+
+.container-links nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.seletor-idioma button {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 6px;
+  padding: 0.35rem 0.55rem;
+  color: white;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.seletor-idioma button:hover,
+.seletor-idioma button.idioma-ativo {
+  color: var(--cor-azul);
+  border-color: var(--cor-azul);
+}
+
+.header_menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.container-links a:hover {
+  color: var(--cor-azul);
+  transform: translateY(-3px) scale(1.02);
+  display: inline-block;
+}
+
+.botao-menu-mobile {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem;
+  border: 0;
+  color: white;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+#projetos,
+#habilidades,
+#contato {
+  scroll-margin-top: 170px;
+}
+
+@media (max-width: 768px) {
+  .container-menu {
+    width: calc(100% - 2rem);
+    height: 64px;
+    padding-inline: 1rem;
+  }
+
+  .botao-menu-mobile {
+    display: flex;
+  }
+
+  .container-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    left: 0;
+    padding: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    background-color: rgba(29, 28, 28, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .container-links.menu-aberto {
+    display: block;
+  }
+
+  .container-links nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .container-links a {
+    padding: 0.9rem 0.75rem;
+  }
+
+  .seletor-idioma {
+    padding: 0.75rem;
+  }
+
+  #projetos,
+  #habilidades,
+  #contato {
+    scroll-margin-top: 90px;
+  }
+}

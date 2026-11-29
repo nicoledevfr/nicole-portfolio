@@ -1,0 +1,241 @@
+.secao-contato {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.container-contato {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.8fr) minmax(320px, 1fr);
+    gap: clamp(40px, 8vw, 120px);
+    width: min(calc(100% - (2 * var(--margem-pagina))), var(--largura-pagina));
+    margin: var(--espacamento-secoes) auto 80px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.container-texto-contato {
+    min-width: 0;
+    width: min(100%, 430px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+.titulo-contato {
+    font-size: var(--tamanho-titulo-pagina);
+    font-family: var(--fonte-primeira);
+    font-weight: 700;
+    color: var(--cor-azul);
+    margin: 0;
+    width: 100%;
+    text-align: left;
+    box-sizing: border-box;
+    padding: 0;
+}
+.texto-contato {
+    max-width: 430px;
+    color: rgb(205, 200, 200);
+    font-family: var(--fonte-primeira);
+    font-size: 15px;
+    line-height: 1.6;
+    width: 100%;
+    margin: 25px 0 0;
+    padding: 0;
+    text-align: left;
+}
+
+.container-formulario,
+.card-formulario,
+.column-formulario {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.column-formulario label {
+   font-size: 17px;
+   font-family: var(--fonte-primeira);
+   margin-bottom: 10px;
+   margin-top: 15px;
+   
+}
+
+.column-formulario input  {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    
+}
+input, textarea {
+    background-color: var(--cor-preta);
+    color: rgb(141, 132, 132);
+    border: none;
+    border-bottom: 2px solid var(--cor-azul); 
+    outline: none;
+    background: transparent;
+ 
+}
+textarea {
+    width: 100%;
+    height: 80px;
+    margin-bottom: 20px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.botao-enviar {
+  animation: flutuar 3s ease-in-out infinite;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  font-family: var(--fonte-primeira);
+  width: 150px;
+  color: white;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--cor-azul);
+  background-color: var(--cor-preta);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.botao-enviar:hover {
+  border-color: #62bfd4; 
+  box-shadow: 0px 4px 15px rgba(121, 180, 223, 0.3);
+}
+.links-contato {
+    margin-top: 20px;
+    font-family: var(--fonte-primeira);
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin: 20px 0 0;
+    padding: 0;
+    text-align: left;
+}
+.links-contato a {
+    width: 100%;
+    margin-top: 10px;
+    color: rgb(169, 165, 165);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+.links-contato a:hover {
+    color: var(--cor-azul);
+}
+
+.swal2-popup.swal-popup {
+    --swal2-backdrop: rgba(0, 0, 0, 0.76);
+    width: min(32rem, calc(100vw - 2rem));
+    padding: 2rem;
+    border: 1px solid rgba(186, 238, 255, 0.32);
+    border-radius: 16px;
+    background: var(--cor-cinza);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    color: white;
+    font-family: var(--fonte-primeira);
+}
+
+.swal2-popup .swal-title {
+    margin-top: 1rem;
+    color: var(--cor-azul);
+    font-family: var(--fonte-primeira);
+    font-size: clamp(1.35rem, 4vw, 1.8rem);
+    font-weight: 600;
+}
+
+.swal2-popup .swal-text {
+    color: rgba(255, 255, 255, 0.82);
+    font-family: var(--fonte-primeira);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.swal2-popup .swal-confirm-button.swal2-styled {
+    min-width: 7rem;
+    border: 1px solid var(--cor-azul);
+    border-radius: 8px;
+    background: var(--cor-azul);
+    color: var(--cor-preta);
+    font-family: var(--fonte-primeira);
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.swal2-popup .swal-confirm-button.swal2-styled:hover {
+    background: #d7f5ff;
+    transform: translateY(-1px);
+}
+
+.swal2-popup .swal-confirm-button.swal2-styled:focus-visible {
+    outline: 3px solid rgba(186, 238, 255, 0.45);
+    outline-offset: 3px;
+    box-shadow: none;
+}
+
+.swal2-icon.swal-icon-success {
+    border-color: var(--cor-azul);
+    color: var(--cor-azul);
+}
+
+.swal2-icon.swal-icon-success [class^="swal2-success-line"] {
+    background-color: var(--cor-azul);
+}
+
+.swal2-icon.swal-icon-success .swal2-success-ring {
+    border-color: rgba(186, 238, 255, 0.3);
+}
+
+.swal2-icon.swal-icon-error {
+    border-color: #ff8291;
+    color: #ff8291;
+}
+
+.swal2-icon.swal-icon-error [class^="swal2-x-mark-line"] {
+    background-color: #ff8291;
+}
+
+@media (max-width: 1370px) {
+    .column-formulario input {
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px) {
+    .container-contato {
+        grid-template-columns: minmax(0, 1fr);
+        width: min(calc(100% - (2 * var(--margem-pagina))), var(--largura-pagina));
+        margin: var(--espacamento-secoes) auto 80px;
+        gap: 60px;
+    }
+
+    .texto-contato {
+        margin-top: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container-contato {
+        width: min(calc(100% - (2 * var(--margem-pagina))), var(--largura-pagina));
+        margin: var(--espacamento-secoes) auto 60px;
+    }
+
+    .titulo-contato {
+        text-align: center;
+        font-size: var(--tamanho-titulo-pagina);
+    }
+
+    .texto-contato {
+        font-size: 14px;
+    }
+
+    .column-formulario label {
+        font-size: 15px;
+    }
+
+    .botao-enviar {
+        width: 100%;
+    }
+}
